@@ -1,0 +1,119 @@
+{
+  "full_name": "Частное предприятие «ДОКТОР РЯДОМ»",
+  "short_name": "ДОКТОР РЯДОМ",
+  "unp": "192601713",
+  "license": {
+    "number": "02040/8121",
+    "date": "15.03.2017",
+    "verification_url": "https://license.gov.by/onelicense/118338"
+  },
+  "legal_address": {
+    "full": "г. Минск, ул. Белинского, д. 54, пом. 274",
+    "city": "Минск",
+    "street": "ул. Белинского",
+    "building": "54",
+    "office": "274",
+    "postal_code": "220113",
+    "country": "Беларусь"
+  },
+  "physical_address": {
+    "full": "220113, Минск, ул. Белинского, 54",
+    "city": "Минск",
+    "street": "ул. Белинского",
+    "building": "54",
+    "postal_code": "220113",
+    "country": "Беларусь"
+  },
+  "registration": {
+    "egr_date": "09.02.2016",
+    "registration_authority": "Единый государственный регистр юридических лиц и индивидуальных предпринимателей Республики Беларусь"
+  },
+  "contacts": {
+    "phones": {
+      "main": "+375 (17) 362-62-78",
+      "mobile_a1": "+375 (29) 662-72-72",
+      "mobile_mts": "+375 (33) 662-72-72"
+    },
+    "email": "kdoktoru@list.ru",
+    "website": "https://kdoktoru.by",
+    "social_media": {
+      "telegram": "https://t.me/kdoktoruby",
+      "viber": "viber://chat?number=%2B375296627272",
+      "whatsapp": "https://wa.me/375296627272"
+    }
+  },
+  "working_hours": {
+    "monday_friday": "9:00-21:00",
+    "saturday": "9:00-14:00",
+    "sunday": "выходной",
+    "formatted": "ПН–ПТ: 9:00–21:00, СБ: 9:00–14:00, ВС: выходной"
+  },
+  "services": [
+    "Консультация стоматолога",
+    "Лечение кариеса",
+    "Профессиональная гигиена полости рта",
+    "Лечение каналов зубов",
+    "Протезирование зубов",
+    "Хирургическая стоматология", 
+    "Имплантация зубов",
+    "Детская стоматология",
+    "Удаление зубов",
+    "Применение дентального микроскопа"
+  ],
+  "specialization": "Стоматологические услуги",
+  "description": "Частная стоматологическая клиника, предоставляющая полный спектр стоматологических услуг с использованием современного оборудования и технологий",
+  "years_in_business": 8,
+  "establishment_year": 2016,
+  "key_advantages": [
+    "Новейшее оборудование и технологии",
+    "Комфортные цены, гарантия на все виды работ",
+    "Опытные и профессиональные специалисты",
+    "Индивидуальный подход, гарантия безопасности"
+  ],
+  "verified_sources": [
+    {
+      "source": "Официальный сайт клиники",
+      "url": "https://kdoktoru.by",
+      "verified_date": "2024-09-22",
+      "data_verified": ["контакты", "услуги", "цены", "врачи"]
+    },
+    {
+      "source": "Единый государственный регистр лицензий Республики Беларусь",
+      "url": "https://license.gov.by/onelicense/118338",
+      "verified_date": "2024-09-22",
+      "data_verified": ["лицензия", "УНП", "адрес"]
+    },
+    {
+      "source": "Google поиск по сайту",
+      "search_query": "site:kdoktoru.by УНП лицензия",
+      "verified_date": "2024-09-22", 
+      "data_verified": ["УНП", "юридический адрес", "лицензия"]
+    }
+  ],
+  "geo_coordinates": {
+    "latitude": 53.9045,
+    "longitude": 27.5615
+  },
+  "quality_indicators": {
+    "rating": 4.8,
+    "reviews_count": 150,
+    "warranty_provided": true,
+    "modern_equipment": true,
+    "experienced_doctors": true
+  },
+  "documents": [
+    {
+      "name": "Договор на оказание платных медицинских услуг",
+      "url": "https://kdoktoru.by/media/pdf/doktor-ryadom-obrazec-dogovora-06-04-2025.pdf"
+    },
+    {
+      "name": "Положение о гарантийных сроках и сроках службы", 
+      "url": "https://kdoktoru.by/media/pdf/doktor-ryadom-polozhenie-o-garantijnych-srokach-i-srokach-sluzby-06-04-2025.pdf"
+    },
+    {
+      "name": "Политика конфиденциальности",
+      "url": "https://kdoktoru.by/politika-konfidencialnosti/"
+    }
+  ],
+  "last_updated": "2024-09-22T09:06:00Z"
+}
